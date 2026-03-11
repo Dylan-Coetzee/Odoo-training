@@ -1,0 +1,10 @@
+<odoo>
+    <record id="estate_category" model="ir.module.category">
+        <field name="name">Real Estate</field>
+    </record>
+
+    <record id="estate_manager" model="res.groups">
+        <field name="name">Estate Manager</field>
+        <field name="category_id" ref="estate_category"/>
+    </record>
+</odoo>
